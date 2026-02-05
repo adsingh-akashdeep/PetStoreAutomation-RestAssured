@@ -1,0 +1,10 @@
+2026-02-05 14:31:11 INFO  UserTests - Setting up test data using Faker...
+2026-02-05 14:31:11 INFO  UserTests - Test user payload created successfully.
+2026-02-05 14:31:11 INFO  UserTests - ******** Creating New User ********
+2026-02-05 14:31:14 INFO  UserTests - ******** User is created ********
+2026-02-05 14:31:14 INFO  UserTests - ******** Reading User info ********
+2026-02-05 14:31:14 INFO  UserTests - ******** User info is displayed ********
+2026-02-05 14:31:14 INFO  UserTests - ******** Updating user ********
+2026-02-05 14:31:14 INFO  UserTests - ******** User is updated ********
+2026-02-05 14:31:14 INFO  UserTests - ******** Deleting User ********
+2026-02-05 14:31:15 INFO  UserTests - ******** User deleted ********

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="api.utilities.ExtentReportManager"></listener>
+    </listeners>
+    <test verbose="2" preserve-order="true" name="C:/Akash folder/Training Practice Stuff/IntelliJ projects/RestAssured-Java-Project">
+        <classes>
+            <class name="api.tests.DDTests">
+            <methods>
+                <include name="testPostUser"/>
+                <include name="testDeleteUserByName"/>
+            </methods>
+        </class>
+            <class name="api.tests.UserTests">
+                <methods>
+                    <include name="testPostUser"/>
+                    <include name="testGetUserByName"/>
+                    <include name="testUpdateUserByName"/>
+                    <include name="testDeleteUserByName"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
